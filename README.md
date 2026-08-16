@@ -40,9 +40,7 @@
     </div>
 
     <script src="script.js"></script>
-</body>
-</html>
-* {
+    * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -135,3 +133,5 @@ body {
 .btn.zero {
     grid-column: span 2;
 }
+</body>
+</html>
